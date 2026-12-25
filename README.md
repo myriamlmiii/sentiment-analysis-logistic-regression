@@ -1,5 +1,9 @@
 # Sentiment Analysis: Logistic Regression Baseline
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#baseline)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Which words separate one short message from the rest? Fit smoothed inverse document frequency on three example messages, then L2-normalize a new vector. This isolates the feature step that precedes logistic regression. Try “the quiet campus” or “late train”.
+
 A classical machine learning approach to toxic tweet classification using Logistic Regression with TF-IDF vectorization, establishing baseline performance for multi-class sentiment analysis on social media text.
 
 ## 🎯 Project Overview
